@@ -1,4 +1,6 @@
-# <Your Name> - PCGAI Data & GenAI Portfolio
+# Karthika - PCGAI Data & GenAI Portfolio
+
+Repository: karthika-v-da-ai
 
 Daily work, module projects and capstone from the PCGAI program.
 
